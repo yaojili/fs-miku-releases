@@ -1,18 +1,21 @@
 {
-  "versionCode": 41108006,
-  "versionName": "4.11.8-Miku-v2.2",
-  "title": "First Strike Miku v2.2 正式更新",
-  "changelog": "1. 新增运行日志导出与 Bug 上报（支持一键上传云端生成追踪编号、保存到本地、直接分享到 QQ；问题描述友好引导且非必填）\n2. 新增「问题反馈」与「功能许愿池」云端提交入口\n3. 新增独立可开关的匿名对局数据统计（胜负/难度/时长/国家/模式/金手指分布），首次点击「已阅读并同意」自动默认开启\n4. 新增玩家交流社区入口（支持一键跳转加入与复制 QQ 群 949278084 及 QQ 频道）",
+  "versionCode": 41108008,
+  "versionName": "4.11.8-Miku-v2.2.2",
+  "title": "First Strike Miku v2.2.2 网络容错优化",
+  "changelog": "1. 新增自定义域名主云端节点（fs-stats.yaojimiku.cc.cd），并保留 workers.dev 备用节点；统计上报、日志上传、问题反馈/许愿池与更新检查均支持主备自动容错回退\n2. 优化国内 GitHub 更新加速镜像顺序：优先 gh-proxy.org，依次回退 gh-proxy.com / ghfast.top / hk.gh-proxy.com 与 GitHub 直连，大幅提升纯国内网络检测更新与下载成功率",
   "forceUpdate": false,
-  "apkSize": 125932706,
-  "apkSha256": "b02479696eb02082684603f82aafc4bd83ceae28e91d0d5042c8879ae8d2bf1a",
+  "apkSize": 125936802,
+  "apkSha256": "9139aac365ee4470fdf4bcd53f447406ecac6f2096d982ac551e8a799b641802",
   "apkUrls": [
-    "https://fs-miku-stats.1132846391.workers.dev/dl/v2.2/FirstStrike_4.11.8_Miku.apk",
-    "https://ghfast.top/https://github.com/yaojili/fs-miku-releases/releases/download/v2.2/FirstStrike_4.11.8_Miku.apk",
-    "https://gh-proxy.com/https://github.com/yaojili/fs-miku-releases/releases/download/v2.2/FirstStrike_4.11.8_Miku.apk",
-    "https://github.com/yaojili/fs-miku-releases/releases/download/v2.2/FirstStrike_4.11.8_Miku.apk"
+    "https://fs-stats.yaojimiku.cc.cd/dl/v2.2.2/FirstStrike_4.11.8_Miku.apk",
+    "https://fs-miku-stats.1132846391.workers.dev/dl/v2.2.2/FirstStrike_4.11.8_Miku.apk",
+    "https://gh-proxy.org/https://github.com/yaojili/fs-miku-releases/releases/download/v2.2.2/FirstStrike_4.11.8_Miku.apk",
+    "https://gh-proxy.com/https://github.com/yaojili/fs-miku-releases/releases/download/v2.2.2/FirstStrike_4.11.8_Miku.apk",
+    "https://ghfast.top/https://github.com/yaojili/fs-miku-releases/releases/download/v2.2.2/FirstStrike_4.11.8_Miku.apk",
+    "https://hk.gh-proxy.com/https://github.com/yaojili/fs-miku-releases/releases/download/v2.2.2/FirstStrike_4.11.8_Miku.apk",
+    "https://github.com/yaojili/fs-miku-releases/releases/download/v2.2.2/FirstStrike_4.11.8_Miku.apk"
   ],
   "pageUrl": "https://github.com/yaojili/fs-miku-releases/releases/latest",
   "backupDiskUrl": "",
-  "telemetryUrl": "https://fs-miku-stats.1132846391.workers.dev/event"
+  "telemetryUrl": "https://fs-stats.yaojimiku.cc.cd/event"
 }
